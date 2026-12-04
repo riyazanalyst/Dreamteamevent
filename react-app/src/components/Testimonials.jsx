@@ -16,14 +16,14 @@ export default function Testimonials() {
   if (!config.testimonials) return null;
 
   return (
-    <section className="testimonial-section reveal">
+    <section className="testimonial-section reveal offscreen-optimized">
       <span className="section-label">Real Stories</span>
       <h2 className="section-title">CLIENT TESTIMONIALS</h2>
       <div className="divider"><span></span><i className="fas fa-diamond"></i><span></span></div>
       <div style={{ marginTop: '36px' }}>
         {config.testimonials.map((t, idx) => (
           <div key={idx} className={`testimonial-card ${idx === activeIndex ? 'active' : ''}`}>
-            <img src={t.image} alt={t.name} className="testimonial-img" />
+            <img src={t.image} alt={t.name} className="testimonial-img" loading="lazy" />
             <div className="stars">
               {[...Array(t.stars)].map((_, i) => <i key={i} className="fas fa-star"></i>)}
             </div>

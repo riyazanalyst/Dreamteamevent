@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { useConfig } from '../hooks/useConfig';
+import { sendTelegramMessage } from '../utils/telegram';
 
 function FooterCallbackForm({ config }) {
   const [form, setForm] = useState({ name: '', phone: '', email: '' });
@@ -9,10 +10,14 @@ function FooterCallbackForm({ config }) {
     e.preventDefault();
     const { name, phone, email } = form;
     if (!name || !phone) return alert('Please enter your Name and Phone.');
-    const to = config.brand?.email1 || '';
-    const subject = encodeURIComponent(`Callback Request from ${name}`);
-    const body = encodeURIComponent(`Name: ${name}\nPhone: ${phone}\nEmail: ${email}\n\nPlease call back at your earliest convenience.`);
-    window.open(`mailto:${to}?subject=${subject}&body=${body}`, '_blank');
+
+    // Send Telegram Notification
+    const telegramText = `<b>📞 New Footer Callback Request</b>\n\n` +
+      `<b>Name:</b> ${name}\n` +
+      `<b>Phone:</b> ${phone}\n` +
+      `<b>Email:</b> ${email || 'Not Specified'}`;
+    sendTelegramMessage(config, telegramText);
+
     setSent(true);
     setTimeout(() => { setSent(false); setForm({ name: '', phone: '', email: '' }); }, 3000);
   };
@@ -35,7 +40,7 @@ export default function Footer() {
   return (
     <>
       {config.footerCallback && (
-        <section className="footer-callback reveal">
+        <section className="footer-callback reveal offscreen-optimized">
           <span className="section-label" style={{ color: 'var(--gold-light)' }}>{config.footerCallback.label}</span>
           <h2 className="section-title" style={{ color: '#fff' }}>{config.footerCallback.title}</h2>
           <div className="divider">
@@ -54,7 +59,7 @@ export default function Footer() {
         </a>
       )}
 
-      <footer className="reveal">
+      <footer className="reveal offscreen-optimized">
         <div className="footer-grid">
           <div className="footer-col footer-brand">
             <div className="logo-name">{config.brand?.name}</div>

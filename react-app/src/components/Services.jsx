@@ -13,9 +13,15 @@ export default function Services() {
       <p>{config.services.subtitle}</p>
       <div className="services-grid">
         {config.services.items?.map((s, idx) => (
-          <div className="service-card" key={idx}>
-            <img src={s.image} alt={s.name} />
-            <div className="service-label">{s.name}</div>
+          <div className="service-card reveal" key={idx} style={{ transitionDelay: `${idx * 100}ms` }}>
+            <img src={s.image} alt={s.name} loading="lazy" />
+            <div className="service-overlay">
+              <h3 className="service-name">{s.name}</h3>
+              {s.description && (
+                <p className="service-desc">{s.description}</p>
+              )}
+              <a href="#" className="service-more">Know More</a>
+            </div>
           </div>
         ))}
       </div>

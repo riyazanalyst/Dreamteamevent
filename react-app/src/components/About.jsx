@@ -10,7 +10,7 @@ export default function About() {
       <div className="about-section" style={{ padding: 0 }}>
         <div className="about-grid">
           {config.about.images?.map((img, idx) => (
-            <img key={idx} src={img.src} alt={img.alt || 'About image'} />
+            <img key={idx} src={img.src} alt={img.alt || 'About image'} loading="lazy" />
           ))}
         </div>
         <div className="about-text">

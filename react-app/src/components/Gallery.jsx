@@ -12,8 +12,8 @@ export default function Gallery() {
       <div className="divider"><span></span><i className="fas fa-diamond"></i><span></span></div>
       <div className="gallery-grid">
         {config.gallery.images?.map((g, idx) => (
-          <div className="gallery-item" key={idx}>
-            <img src={g.src} alt="Gallery Image" />
+          <div className="gallery-item reveal" key={idx} style={{ transitionDelay: `${idx * 80}ms` }}>
+            <img src={g.src} alt="Gallery Image" loading="lazy" />
           </div>
         ))}
       </div>

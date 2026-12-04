@@ -15,8 +15,10 @@ export default function WhyChooseUs() {
       <div className="why-inner">
         <div className="why-col">
           {config.whyChoose.leftItems?.map((item, idx) => (
-            <div className="why-item" key={idx}>
-              <i className={`why-icon ${item.icon}`}></i>
+            <div className="why-item reveal" key={idx} style={{ transitionDelay: `${idx * 150}ms` }}>
+              <div className="why-icon-wrap">
+                <i className={item.icon}></i>
+              </div>
               <div>
                 <h4>{item.title}</h4>
                 <p>{item.text}</p>
@@ -24,11 +26,13 @@ export default function WhyChooseUs() {
             </div>
           ))}
         </div>
-        <img className="why-center-img reveal" src={config.whyChoose.centerImage} alt="Why Choose Us" />
+        <img className="why-center-img reveal" src={config.whyChoose.centerImage} alt="Why Choose Us" loading="lazy" />
         <div className="why-col">
           {config.whyChoose.rightItems?.map((item, idx) => (
-            <div className="why-item right" key={idx}>
-              <i className={`why-icon ${item.icon}`}></i>
+            <div className="why-item right reveal" key={idx} style={{ transitionDelay: `${idx * 150}ms` }}>
+              <div className="why-icon-wrap">
+                <i className={item.icon}></i>
+              </div>
               <div>
                 <h4>{item.title}</h4>
                 <p>{item.text}</p>

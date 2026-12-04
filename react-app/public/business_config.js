@@ -37,20 +37,24 @@ const BUSINESS_CONFIG = {
       "href": "#"
     },
     {
-      "label": "About Us",
-      "href": "#about"
-    },
-    {
-      "label": "Our Work",
+      "label": "Services",
       "href": "#services"
     },
     {
-      "label": "Event Planning",
-      "href": "#why"
+      "label": "Our Work",
+      "href": "#our-work"
+    },
+    {
+      "label": "Event Highlights",
+      "href": "#highlights"
     },
     {
       "label": "Blogs",
       "href": "#blogs"
+    },
+    {
+      "label": "About Us",
+      "href": "#about"
     },
     {
       "label": "Contact",
@@ -81,14 +85,14 @@ const BUSINESS_CONFIG = {
     "subtitle": "We are the best wedding & event planners in Bhopal. Carefully delivering services."
   },
   "about": {
+    "bannerImage": "images/why-center.jpg",
     "label": "Welcome to",
     "title": "EVOKE EVENT &WEDDING PLANNERS",
     "paragraphs": [
-      "Evoke Event & Wedding Planners is one of the most sought-after wedding planning companies in Bhopal. We take pride in providing a seamless, stress-free planning experience, delivering the most beautiful and memorable events our clients have ever witnessed.",
-      "Our expert team handles every detail with care and creativity — from intimate gatherings to grand celebrations. We believe every couple deserves a perfectly tailored experience that reflects their unique love story.",
-      "With years of experience and hundreds of successful events, our dedicated professionals bring passion and precision to every occasion."
+      "At Evoke Event & Wedding Planners, we believe that every celebration is a unique and special moment worth cherishing. As one of the leading event and wedding planning companies in Bhopal and Indore, we specialize in crafting extraordinary events that reflect your personality and style. Our team of dedicated professionals is passionate about turning your dreams into reality, creating unforgettable experiences for you and your guests.",
+      "Founded with a vision to redefine event planning, Evoke Event Co. (EEC by Anshul) has emerged as a trusted name in the industry. With years of experience and a creative approach, we have successfully executed a wide range of events, from intimate weddings to grand corporate gatherings in Bhopal, Indore & all over Madhya Pradesh. Our commitment to excellence, attention to detail, and personalized service sets us apart, making us the preferred choice for all your event planning needs."
     ],
-    "buttonText": "KNOW MORE",
+    "buttonText": "CONTACT US",
     "images": [
       {
         "src": "images/about-1.jpg",
@@ -106,7 +110,53 @@ const BUSINESS_CONFIG = {
         "src": "images/about-4.jpg",
         "alt": "Event Lighting"
       }
-    ]
+    ],
+    "process": {
+      "title": "OUR PROCESS",
+      "label": "Planning To Execution",
+      "steps": [
+        {
+          "label": "INITIAL CONSULTATION",
+          "text": "Our journey begins with a detailed consultation. We take the time to understand your vision, preferences, and goals. Whether it's a wedding, corporate event, or special celebration, this phase allows us to align our services with your unique requirements."
+        },
+        {
+          "label": "CONCEPTUALIZATION",
+          "text": "Next, we develop a comprehensive event concept. This includes initial design boards, theme options, and layout drafts to visualize the look and feel of your celebration."
+        },
+        {
+          "label": "DESIGN & DECORATION",
+          "text": "Our designers craft stunning visual experiences, from customized floral arrangements and stage backdrops to ambient lighting setups and table designs."
+        },
+        {
+          "label": "EXECUTION",
+          "text": "On the event day, our coordination team manages all aspects of setup, scheduling, vendor checkpoints, and timing, allowing you to relax and enjoy your day."
+        },
+        {
+          "label": "GUEST EXPERIENCE",
+          "text": "We ensure a flawless experience for your guests, coordinating hospitality desks, gift distribution, floor seating layouts, and entertainment cues."
+        }
+      ]
+    },
+    "founder": {
+      "title": "FOUNDER MESSAGE",
+      "label": "Evoke Event Co.",
+      "name": "Anshul Daharwal",
+      "image": "images/about-1.jpg",
+      "paragraphs": [
+        "Welcome to Evoke Event & Wedding Planners!",
+        "At Evoke Event & Wedding Planners, we are passionate about crafting unforgettable memories. Our story began over a decade ago with a mission to transform each client's unique vision into a stunning reality. We specialize not just in weddings, but in creating exceptional events that leave a lasting impact.",
+        "With more than 10 years of experience, our expert team is dedicated to delivering flawless planning and execution for both weddings and events. Whether you dream of a grand palace wedding, a tranquil beach ceremony, an intimate celebration in a scenic location, or a standout corporate event, we are here to make it happen.",
+        "Our commitment to excellence ensures that every detail is meticulously handled, allowing you to relax and enjoy your special day. We pride ourselves on our ability to blend creativity and precision, ensuring that every event we manage is a true reflection of your style and personality.",
+        "Thank you for considering Evoke Event & Wedding Planners to be part of your special moments. We look forward to creating magical and memorable experiences together, whether it's a wedding, a social gathering or a corporate event."
+      ]
+    },
+    "harmony": {
+      "title": "HARMONY IN EVENT CRAFTING",
+      "label": "EEC By Anshul",
+      "approach": "With a passion for creating unforgettable experiences, we go beyond the ordinary to infuse creativity and innovation into every event we undertake. Our meticulous attention to detail guarantees that every aspect, from venue selection to décor and entertainment, is curated to perfection. Whether it's a grand celebration or an intimate gathering, our goal is to transform your vision into a seamless reality, allowing you to relax and enjoy every moment.",
+      "values": "Professionalism: We prioritize our clients' needs, offering tailored solutions and tangible results while exceeding expectations. Integrity: Trust, honesty, and transparency are the cornerstones of our work culture. We value the relationships we build with clients and vendors alike. Innovation: Creativity is our driving force. We bring fresh ideas to the table, producing compelling, creative work.",
+      "vision": "Evoke Event Co. by Anshul (EEC) is devoted to turning your dreams into reality. With a focus on quality and 100% client satisfaction, we leverage creativity, experience, and management skills to reduce your involvement, allowing you to savor every joyous moment of your special day. Our commitment extends beyond expectations, ensuring a seamless and memorable experience."
+    }
   },
   "services": {
     "label": "Crafting Dream Events with Passion and Purpose",
@@ -114,47 +164,142 @@ const BUSINESS_CONFIG = {
     "subtitle": "From the grandest celebrations to the most intimate gatherings, our team of dedicated professionals crafts experiences that go beyond expectations, ensuring every detail is perfect.",
     "items": [
       {
-        "name": "Wedding Planning",
-        "image": "images/svc-1.jpg"
+        "name": "Wedding Planning & Management",
+        "image": "images/svc-1.jpg",
+        "description": "Your ultimate destination for all your wedding planning needs. As the finest wedding planning company in Bhopal."
       },
       {
-        "name": "Corporate Events",
-        "image": "images/svc-2.jpg"
+        "name": "Corporate Event Management",
+        "image": "images/svc-2.jpg",
+        "description": "Professional corporate event management for conferences, product launches, team celebrations, and gala dinners."
       },
       {
-        "name": "Destination Weddings",
-        "image": "images/svc-3.jpg"
+        "name": "Hospitality & Guest Management",
+        "image": "images/svc-3.jpg",
+        "description": "Seamless guest management and hospitality services ensuring every attendee feels welcome and valued."
       },
       {
         "name": "Stage Decoration",
-        "image": "images/svc-4.jpg"
+        "image": "images/svc-4.jpg",
+        "description": "Stunning stage designs and decorations that transform ordinary venues into extraordinary visual experiences."
       },
       {
         "name": "Catering Services",
-        "image": "images/svc-5.jpg"
+        "image": "images/svc-5.jpg",
+        "description": "Multi-cuisine catering with exquisite menus crafted by expert chefs for an unforgettable dining experience."
       },
       {
-        "name": "Photography",
-        "image": "images/svc-6.jpg"
+        "name": "Photography & Films",
+        "image": "images/svc-6.jpg",
+        "description": "Capture every precious moment with our professional photographers and cinematic videographers."
       },
       {
         "name": "Entertainment",
-        "image": "images/svc-7.jpg"
+        "image": "images/svc-7.jpg",
+        "description": "Live bands, DJs, dancers, and performers to keep your guests entertained throughout the celebration."
       },
       {
         "name": "Venue Booking",
-        "image": "images/svc-8.jpg"
+        "image": "images/svc-8.jpg",
+        "description": "Access our exclusive network of premium venues — from grand banquet halls to intimate garden settings."
       },
       {
         "name": "Make-up Artists",
-        "image": "images/svc-9.jpg"
+        "image": "images/svc-9.jpg",
+        "description": "Top bridal and event make-up artists to ensure you look your absolute best on your special day."
       }
     ]
   },
   "contact": {
+    "bannerImage": "images/why-center.jpg",
     "label": "Beautiful Bride, Sweet Groom",
     "title": "CONTACT US",
-    "subtitle": "Feel free to reach us at Evoke Event & Wedding Planners. Our team of dedicated professionals is ready to assist you with making your dream event a reality — from venue selection to floral arrangements."
+    "subtitle": "Feel free to reach us at Evoke Event & Wedding Planners. Our team of dedicated professionals is ready to assist you with making your dream event a reality — from venue selection to floral arrangements.",
+    "mapIframe": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3666.2163914848386!2d77.4278457!3d23.217036!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x397c4244b7d5eb45%3A0xb3debb96cb13010b!2sArera%20Colony%2C%20Bhopal%2C%20Madhya%20Pradesh%20462016!5e0!3m2!1sen!2sin!4v1718227000000!5m2!1sen!2sin"
+  },
+  "telegram": {
+    "enabled": false,
+    "botToken": "",
+    "chatId": ""
+  },
+  "ourWork": {
+    "bannerImage": "images/why-center.jpg",
+    "label": "Capturing The Joy And Elegance Of Our Events",
+    "title": "SHOWCASE OF EXCELLENCE",
+    "subtitle": "Discover the exceptional work of Evoke Event & Wedding planner in Bhopal and Indore. Our portfolio showcases stunning weddings and seamless corporate events, highlighting our expertise in event design, guest management, and hospitality. Experience how we transform visions into reality with meticulous attention to detail and unparalleled creativity.",
+    "categories": [
+      "ALL",
+      "WEDDING",
+      "CONCERTS",
+      "BIRTHDAY",
+      "ANNIVERSARY"
+    ],
+    "images": [
+      {
+        "src": "images/about-1.jpg",
+        "category": "WEDDING"
+      },
+      {
+        "src": "images/about-2.jpg",
+        "category": "WEDDING"
+      },
+      {
+        "src": "images/svc-7.jpg",
+        "category": "CONCERTS"
+      },
+      {
+        "src": "images/svc-6.jpg",
+        "category": "CONCERTS"
+      },
+      {
+        "src": "images/about-3.jpg",
+        "category": "BIRTHDAY"
+      },
+      {
+        "src": "images/about-4.jpg",
+        "category": "BIRTHDAY"
+      },
+      {
+        "src": "images/svc-1.jpg",
+        "category": "ANNIVERSARY"
+      },
+      {
+        "src": "images/svc-2.jpg",
+        "category": "ANNIVERSARY"
+      }
+    ]
+  },
+  "highlights": {
+    "bannerImage": "images/why-center.jpg",
+    "label": "Event Highlights",
+    "title": "CHERISHED MEMORIES",
+    "subtitle": "Experience the joy, love, and magic we bring to every wedding through our highlight videos.",
+    "items": [
+      {
+        "thumbnail": "images/about-1.jpg",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+        "title": "Grand Royal Wedding",
+        "description": "A magnificent wedding ceremony full of color, music, and beautiful moments."
+      },
+      {
+        "thumbnail": "images/about-2.jpg",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+        "title": "Corporate Annual Gala",
+        "description": "Celebrating milestones and accomplishments with a grand evening dinner."
+      },
+      {
+        "thumbnail": "images/svc-7.jpg",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+        "title": "Live Music Concert",
+        "description": "Electrifying sound and visuals for a crowd of thousands."
+      },
+      {
+        "thumbnail": "images/about-3.jpg",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+        "title": "Magical Kids Birthday",
+        "description": "Unicorn theme decorations and fun activities for kids."
+      }
+    ]
   },
   "gallery": {
     "label": "Our Portfolio",
@@ -322,6 +467,7 @@ const BUSINESS_CONFIG = {
     ]
   },
   "blogs": {
+    "bannerImage": "images/why-center.jpg",
     "label": "Please Read From Our",
     "title": "OUR BLOGS",
     "items": [

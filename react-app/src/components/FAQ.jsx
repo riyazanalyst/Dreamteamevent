@@ -8,7 +8,7 @@ export default function FAQ() {
   if (!config.faqs) return null;
 
   return (
-    <section className="faq-section reveal">
+    <section className="faq-section reveal offscreen-optimized">
       <span className="section-label">Find Your Answers</span>
       <h2 className="section-title">FREQUENTLY ASKED QUESTIONS</h2>
       <div className="divider"><span></span><i className="fas fa-diamond"></i><span></span></div>
